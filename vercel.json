@@ -1,6 +1,19 @@
 {
-    "rewrites": [
-      { "source": "/(.*)", "destination": "/" }
-    ]
-  }
-  
+  "routes": [
+    {
+      "src": "/sap/?",
+      "dest": "/sap/index.html"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/sap/.*",
+      "status": 404
+    },
+    {
+      "src": "/.*",
+      "dest": "/index.html"
+    }
+  ]
+}

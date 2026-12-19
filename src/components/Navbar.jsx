@@ -72,6 +72,7 @@ const Navbar = () => {
 
                 {/* Desktop Menu */}
                 <ul className='hidden md:flex items-center gap-8'>
+                    <li><a href="/sap/" className="text-gray-300 hover:text-purple-400">SAP Projects</a></li>
                     {["about", "portfolio", "contact"].map((section, index) => (
                         <motion.li 
                             key={section}
@@ -150,6 +151,7 @@ const Navbar = () => {
                     transition={{ type: "spring", damping: 20 }}
                 >
                     <ul className='space-y-8 mt-20'>
+                        <li><a href="/sap/" onClick={closeNav} className="text-2xl text-gray-300 hover:text-purple-400">SAP Projects</a></li>
                         {["about", "portfolio", "contact"].map((section, index) => (
                             <motion.li 
                                 key={section}
